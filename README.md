@@ -1,1 +1,1 @@
-You need more time; and you probably always will.
+Executive ability is prominent in your make-up.
