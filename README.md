@@ -1,1 +1,2 @@
-You will inherit millions of dollars.
+Q:	What's a WASP's idea of open-mindedness?
+A:	Dating a Canadian.
