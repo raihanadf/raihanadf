@@ -1,1 +1,1 @@
-Today is the first day of the rest of the mess.
+You will obey or molten silver will be poured into your ears.
