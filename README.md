@@ -1,1 +1,3 @@
-You will obey or molten silver will be poured into your ears.
+"... an experienced, industrious, ambitious, and often quite often
+picturesque liar."
+		-- Mark Twain
