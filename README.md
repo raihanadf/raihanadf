@@ -1,2 +1,3 @@
-A kind of Batman of contemporary letters.
-		-- Philip Larkin on Anthony Burgess
+You never have to change anything you got up in the middle of the night
+to write.
+		-- Saul Bellow
