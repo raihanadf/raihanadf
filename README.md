@@ -1,3 +1,2 @@
-The difference between the right word and the almost right word is the
-difference between lightning and the lightning bug.
+Wrinkles should merely indicate where smiles have been.
 		-- Mark Twain
