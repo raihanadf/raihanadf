@@ -1,1 +1,2 @@
-Living your life is a task so difficult, it has never been attempted before.
+The very ink with which all history is written is merely fluid prejudice.
+		-- Mark Twain
